@@ -4,7 +4,7 @@ keywords = ["math"]
 defaultTargets = ["IrisMath"]
 
 [leanOptions]
-pp.unicode.fun = true 
+pp.unicode.fun = true
 relaxedAutoImplicit = true
 weak.linter.mathlibStandardSet = true
 maxSynthPendingDepth = 3
@@ -13,7 +13,7 @@ linter.style.header = false
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.32.1"
+rev = "v4.33.0-rc1"
 
 [[require]]
 name = "iris"
