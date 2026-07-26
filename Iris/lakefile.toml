@@ -18,6 +18,9 @@ name = "Iris"
 name = "IrisTest"
 globs = ["Iris.*"]
 
+[[lean_lib]]
+name = "IrisTutorial"
+
 [[lean_exe]]
 name = "dumpPortingData"
 srcDir = "Iris/Std"

@@ -1295,7 +1295,7 @@ end DiscreteFunURF
 
 section option
 
-open CMRA Option
+open CMRA _root_.Option
 
 variable [CMRA α]
 
