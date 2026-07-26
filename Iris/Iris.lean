@@ -8,3 +8,4 @@ public import Iris.Instances
 public import Iris.ProofMode
 public import Iris.Std
 public import Iris.Tests
+public import IrisTutorial
