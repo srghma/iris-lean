@@ -9,6 +9,8 @@ public import Iris.Algebra.Auth
 public import Iris.Algebra.Excl
 meta import Iris.Std.RocqPorting
 
+set_option linter.ambiguousOpen false
+
 public section
 
 /-!

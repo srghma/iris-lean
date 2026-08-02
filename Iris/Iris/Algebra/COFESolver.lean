@@ -8,6 +8,8 @@ module
 public import Iris.Algebra.OFE
 meta import Iris.Std.RocqPorting
 
+set_option linter.unusedSimpArgs false
+
 @[expose] public section
 
 #rocq_ignore solution "Use OFE.iso + Inhabited + COFE."
@@ -277,12 +279,12 @@ def Tower.isoAux : OFE.Iso (F (Tower F) (Tower F)) (Tower F) where
     refine .trans (y := map (upN F n) (downN F n) (X (k+n+1))) ?_ ?_
     · refine fun m => map_ne.eqv (fun m' Y => ?_) (fun m' Y => ?_) m _
       · dsimp [Function.comp, Hom.comp, Tower.embed, Tower.proj, embed]
-        simp [(by omega : k ≤ k+n+1)]
+        simp [Hom.comp, Tower.embed, Tower.proj, embed, (by omega : k ≤ k+n+1)]
         have {a e} : down F (k + n) (eqToHom e (upN F a Y)) ≡ upN F n Y := by
           cases Nat.add_left_cancel (k := n+1) e; exact (down_up _)
         exact this.dist
       · dsimp [Function.comp, Hom.comp, Tower.embed, Tower.proj, embed]
-        simp [show ¬k+n+1 ≤ k by omega]
+        simp [Hom.comp, Tower.embed, Tower.proj, embed, show ¬k+n+1 ≤ k by omega]
         have {a e} : downN F a (eqToHom e (up F (k + n) Y)) ≡ downN F n Y := by
           cases Nat.add_left_cancel (m := n+1) e; exact (downN ..).ne.eqv (down_up _)
         exact this.dist

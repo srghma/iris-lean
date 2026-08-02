@@ -4,6 +4,8 @@ public import Batteries.Data.Int
 public import Batteries.Data.Nat.Bitwise
 import all Init.Data.Nat.Bitwise.Basic
 
+set_option linter.ambiguousOpen false
+
 @[expose] public section
 
 namespace FromMathlib
