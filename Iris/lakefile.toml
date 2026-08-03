@@ -13,10 +13,14 @@ rev = "v4.33.0-rc1"
 
 [[lean_lib]]
 name = "Iris"
+moreLeanArgs = ["-Dlinter.ambiguousOpen=false"]
 
 [[lean_lib]]
 name = "IrisTest"
 globs = ["Iris.*"]
+
+[[lean_lib]]
+name = "IrisTutorial"
 
 [[lean_exe]]
 name = "dumpPortingData"

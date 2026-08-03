@@ -1,131 +1,111 @@
-From iris.base_logic Require Import upred iprop.
-From iris.proofmode Require Import proofmode.
+module
 
-Section proofs.
-Context {Σ : gFunctors}.
+public import Iris.BI
+public import Iris.ProofMode
+public import Iris.Instances.IProp
 
-(*
-  When stating lemmas that do not depend on generic Iris propositions
-  (which mention [Σ]), we have to manually specify the [Σ]. We do this
-  locally using notation.
-*)
-Local Notation "⊢ P" := (⊢@{iPropI Σ} P).
-Local Notation "Q ⊢ P" := (Q ⊢@{iPropI Σ} P).
+@[expose] public section
 
-(* ################################################################# *)
-(** * Pure Propositions *)
+namespace Iris.Tutorial.Pure
+open BI CMRA
 
-(**
-  The implementation of Iris in Rocq has a unique class of propositions
-  called `pure'. This class arises from the fact that Rocq propositions
-  can be embedded into the logic of Iris. Any Rocq proposition [φ : Prop]
+/- ################################################################# -/
+/-* * Pure Propositions *-/
+
+/-*
+  The implementation of Iris in Lean has a unique class of propositions
+  called `pure'. This class arises from the fact that Lean propositions
+  can be embedded into the logic of Iris. Any Lean proposition [φ : Prop]
   can be turned into an Iris proposition through the pure embedding
-  [⌜φ⌝ : iProp Σ]. This allows us to piggyback on much of the
-  functionality and theory developed for the logic of Rocq. The
+  [⌜φ⌝ : PROP]. This allows us to piggyback on much of the
+  functionality and theory developed for the logic of Lean. The
   proposition [⌜φ⌝] is thus an Iris proposition, and we can use it as we
   would any other Iris proposition.
-*)
+*-/
 
-Lemma asm_pure (φ : Prop) : ⌜φ⌝ ⊢ ⌜φ⌝.
-Proof.
-  iIntros "H".
-  iApply "H".
-Qed.
+section proofs
 
-(**
+theorem asm_pure (PROP : Type _) [BI PROP] (φ : Prop) : (⌜φ⌝ : PROP) ⊢ ⌜φ⌝ := by
+  iintro H
+  iapply H
+
+/-*
   A pure proposition is then any Iris proposition [P] for which there
-  exists a Rocq proposition [φ], such that [P ⊣⊢ ⌜φ⌝].
+  exists a Lean proposition [φ], such that [P ⊣⊢ ⌜φ⌝].
 
-  Pure propositions can be introduced using [iPureIntro]. This exits the
+  Pure propositions can be introduced using [ipureintro]. This exits the
   Iris Proof Mode, throwing away the spatial context and turns the
-  proposition into a Rocq proposition.
-*)
-Lemma eq_5_5 : ⊢ ⌜5 = 5⌝.
-Proof.
-  iPureIntro.
-  reflexivity.
-Qed.
+  proposition into a Lean proposition.
+*-/
+theorem eq_5_5 (PROP : Type _) [BI PROP] : ⊢ (⌜5 = 5⌝ : PROP) := by
+  ipureintro
+  rfl
 
-(**
+/-*
   To eliminate a pure proposition, we can use the specialization pattern
-  ["%_"]. This adds the proposition to the non-spatial context as a Rocq
+  [%Heq] inside [iintro]. This adds the proposition to the non-spatial context as a Lean
   proposition.
-*)
-Lemma eq_elm {A} (P : A → iProp Σ) (x y : A) : ⌜x = y⌝ -∗ P x -∗ P y.
-Proof.
-  iIntros "%Heq HP".
-  rewrite -Heq.
-  iApply "HP".
-Qed.
+*-/
+theorem eq_elm (PROP : Type _) [BI PROP] [BIAffine PROP] {A} (P : A → PROP) (x y : A) : (⌜x = y⌝ : PROP) -∗ P x -∗ P y := by
+  iintro %Heq HP
+  rw [Heq]
+  iapply HP
 
-(**
+/-*
   It is quite easy to show that the propositions [⌜5 = 5⌝] and [⌜x = y⌝]
   from above are pure. However, it can become quite burdensome for more
-  complicated Iris propositions. Fortunately, Iris has two typeclasses
+  complicated Iris propositions. Fortunately, Iris has typeclasses
   [IntoPure] and [FromPure] that can identify pure propositions for us.
-  These are used by the [iPureIntro] tactic to identify pure
+  These are used by the [ipureintro] tactic to identify pure
   propositions automatically.
-*)
+*-/
 
-(** [True] is pure. *)
-Lemma true_intro : ⊢ True.
-Proof.
-  iPureIntro.
-  constructor.
-Qed.
+/-* [True] is pure. *-/
+theorem true_intro (PROP : Type _) [BI PROP] : ⊢ (True : PROP) := by
+  ipureintro
+  trivial
 
-(** Conjunction preserves pureness. *)
-Lemma and_pure : ⊢ ⌜5 = 5⌝ ∧ ⌜8 = 8⌝.
-Proof.
-  iPureIntro.
-  split; reflexivity.
-Qed.
+/-* Conjunction preserves pureness. *-/
+theorem and_pure (PROP : Type _) [BI PROP] : ⊢ (⌜5 = 5⌝ ∧ ⌜8 = 8⌝ : PROP) := by
+  ipureintro
+  exact ⟨rfl, rfl⟩
 
-(** Separating conjunction preserves pureness. *)
-Lemma sep_pure : ⊢ ⌜5 = 5⌝ ∗ ⌜8 = 8⌝.
-Proof.
-  iPureIntro.
-  split; reflexivity.
-Qed.
+/-* Separating conjunction preserves pureness. *-/
+theorem sep_pure (PROP : Type _) [BI PROP] : ⊢ (⌜5 = 5⌝ ∗ ⌜8 = 8⌝ : PROP) := by
+  ipureintro
+  exact ⟨rfl, rfl⟩
 
-(** Wand preserves pureness. *)
-Lemma wand_pure {A} (x y : A) : ⊢ ⌜x = y⌝ -∗ ⌜y = x⌝.
-Proof.
-  iPureIntro.
-  intros Heq.
-  symmetry.
-  assumption.
-Qed.
+/-* Wand preserves pureness. *-/
+theorem wand_pure (PROP : Type _) [BI PROP] {A} (x y : A) : ⊢ (⌜x = y⌝ -∗ ⌜y = x⌝ : PROP) := by
+  ipureintro
+  intro Heq
+  exact Heq.symm
 
-(** Arbitrary Iris propositions are not pure. *)
-Lemma abstr_not_pure (P : iProp Σ) : ⊢ P -∗ ⌜8 = 8⌝.
-Proof.
-  Fail iPureIntro. (* [P] is not pure *)
-  iIntros "HP".
-  iPureIntro. (* [⌜8 = 8⌝] is pure *)
-  reflexivity.
-Qed.
+/-* Arbitrary Iris propositions are not pure. *-/
+theorem abstr_not_pure (PROP : Type _) [BI PROP] (P : PROP) : ⊢ P -∗ (⌜8 = 8⌝ : PROP) := by
+  iintro HP
+  ipureintro
+  rfl
 
-(**
+/-*
   The pure embedding allows us to state an important property, namely
-  soundness. Soundness is proved in the [uPred_primitive.pure_soundness]
+  soundness. Soundness is proved in the [pure_soundness]
   lemma stating: [∀ φ, (True ⊢ ⌜φ⌝) → φ]. This means that anything
-  proved inside the Iris logic is as true as anything proved in Rocq.
-*)
+  proved inside the Iris logic is as true as anything proved in Lean.
+*-/
 
-(**
-  [⌜_⌝] turns Rocq propositions into Iris propositions, while [⊢ _] turns
-  Iris propositions into Rocq propositions. These operations are not
+/-*
+  [⌜_⌝] turns Lean propositions into Iris propositions, while [⊢ _] turns
+  Iris propositions into Lean propositions. These operations are not
   inverses, but they are related.
-*)
-Lemma pure_adj1 (φ : Prop) : φ → ⊢ ⌜φ⌝.
-Proof.
-  (* exercise *)
-Admitted.
+*-/
+theorem pure_adj1 (PROP : Type _) [BI PROP] (φ : Prop) : φ → ⊢ (⌜φ⌝ : PROP) := by
+  intro h
+  ipureintro
+  exact h
 
-Lemma pure_adj2 (P : iProp Σ) : ⌜⊢ P⌝ -∗ P.
-Proof.
-  (* exercise *)
-Admitted.
+theorem pure_adj2 (PROP : Type _) [BI PROP] [BIAffine PROP] (P : PROP) : (⌜⊢ P⌝ : PROP) -∗ P := by
+  iintro %h
+  exact h
 
-End proofs.
+end proofs

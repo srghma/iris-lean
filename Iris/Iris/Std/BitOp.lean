@@ -4,6 +4,8 @@ public import Batteries.Data.Int
 public import Batteries.Data.Nat.Bitwise
 import all Init.Data.Nat.Bitwise.Basic
 
+set_option linter.ambiguousOpen false
+
 @[expose] public section
 
 namespace FromMathlib
@@ -126,7 +128,7 @@ end Nat
 
 namespace Int
 
-open Nat _root_.Int
+open _root_.FromMathlib.Nat _root_.Int
 
 /-- NB. Copied from Mathlib
 `lor` takes two integers and returns their bitwise `or` -/

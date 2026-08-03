@@ -9,6 +9,8 @@ public import Iris.Algebra.Auth
 public import Iris.Algebra.Excl
 meta import Iris.Std.RocqPorting
 
+set_option linter.ambiguousOpen false
+
 public section
 
 /-!
@@ -21,7 +23,7 @@ and the authority `●E a`.
 
 namespace Iris
 
-open OFE CMRA Auth Excl Option
+open OFE CMRA Auth Excl _root_.Iris.Option _root_.Iris.OFE.Option
 
 namespace ExclAuth
 

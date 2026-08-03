@@ -14,11 +14,13 @@ public import Iris.Algebra.IsOp
 public import Iris.Algebra.Updates
 public import Iris.Algebra.LeibnizSet
 
+set_option linter.ambiguousOpen false
+
 namespace Iris
 
 @[expose] public section
 
-open Std PartialMap
+open _root_.Iris.Std PartialMap
 
 universe u v
 
