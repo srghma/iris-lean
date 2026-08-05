@@ -1,0 +1,129 @@
+image: ralfjung/opam-ci:opam2
+
+stages:
+  - build
+  - notify
+
+variables:
+  CPU_CORES: "10"
+  OCAML: "ocaml-variants.4.14.0+options ocaml-option-flambda"
+  # Avoid needlessly increasing our TCB with native_compute
+  COQEXTRAFLAGS: "-native-compiler no"
+  # Debugging.
+  GIT_CURL_VERBOSE: "1"
+
+.only_branches: &only_branches
+  rules:
+  - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == "master" && $CI_PROJECT_NAMESPACE == "iris"
+  - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH =~ /^ci.*/ && $CI_PROJECT_NAMESPACE == "iris"
+
+.only_mr: &only_mr
+  rules:
+  - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+
+.branches_and_mr: &branches_and_mr
+  rules:
+  - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == "master" && $CI_PROJECT_NAMESPACE == "iris"
+  - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH =~ /^ci.*/ && $CI_PROJECT_NAMESPACE == "iris"
+  - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+
+.branches_and_labeled_mr: &branches_and_labeled_mr
+  rules:
+  - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == "master" && $CI_PROJECT_NAMESPACE == "iris"
+  - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH =~ /^ci.*/ && $CI_PROJECT_NAMESPACE == "iris"
+  - if: $CI_PIPELINE_SOURCE == "merge_request_event" && $CI_MERGE_REQUEST_LABELS =~ /.*CI-full.*/
+
+.template: &template
+  <<: *branches_and_labeled_mr
+  stage: build
+  interruptible: true
+  tags:
+  - fp
+  script:
+  - git clone https://gitlab-ci-token:${CI_JOB_TOKEN}@gitlab.mpi-sws.org/iris/ci.git ci -b opam2 --depth 1
+  - ci/buildjob
+  cache:
+    key: "$CI_JOB_NAME"
+    paths:
+    - _opam/
+
+## Build jobs
+
+# We are in Rocq's CI test suite, so better make sure we keep working with Rocq master.
+build-rocq.dev:
+  <<: *template
+  variables:
+    OCAML: "ocaml-base-compiler.4.14.0" # for faster rebuilds
+    OPAM_PINS: "rocq-core version dev"
+
+# The newest version runs with timing, outside MRs.
+build-rocq.9.2.0:
+  <<: *template
+  <<: *only_branches
+  variables:
+    OPAM_PINS: "rocq-core version 9.2.0   rocq-stdlib version 9.1.0"
+    DENY_WARNINGS: "1"
+    MANGLE_NAMES: "1"
+    OPAM_PKG: "1"
+    OPAM_PKG_ALT_SOURCE_REPO: "https://github.com/rocq-iris/iris.git"
+    DOC_DIR: "coqdoc@center.mpi-sws.org:iris"
+    DOC_OPTS: "--external https://plv.mpi-sws.org/coqdoc/stdpp/ stdpp"
+  tags:
+  - fp-timing
+  interruptible: false
+
+# The newest version also runs in MRs, without timing.
+build-rocq.9.2.0-mr:
+  <<: *template
+  <<: *only_mr
+  variables:
+    OPAM_PINS: "rocq-core version 9.2.0   rocq-stdlib version 9.1.0"
+    DENY_WARNINGS: "1"
+    MANGLE_NAMES: "1"
+
+# Also ensure Dune works.
+build-rocq.9.2.0-dune:
+  <<: *template
+  variables:
+    OPAM_PINS: "rocq-core version 9.2.0   rocq-stdlib version 9.1.0"
+    MAKE_TARGET: "dune"
+
+build-rocq.9.1.1:
+  <<: *template
+  variables:
+    OPAM_PINS: "rocq-core version 9.1.1   rocq-stdlib version 9.0.0"
+
+# The oldest version runs in MRs, without name mangling.
+build-rocq.9.0.1:
+  <<: *template
+  <<: *branches_and_mr
+  variables:
+    OPAM_PINS: "rocq-core version 9.0.1  rocq-stdlib version 9.0.0"
+    DENY_WARNINGS: "1"
+
+trigger-nightly:
+  <<: *template
+  variables:
+    STDPP_REPO: "iris/stdpp"
+    OPAM_PINS: "rocq-core version $NIGHTLY_COQ   git+https://gitlab.mpi-sws.org/$STDPP_REPO#$STDPP_REV"
+    CI_COQCHK: "1"
+  rules:
+  - if: $CI_PROJECT_NAMESPACE != "iris"
+    when: never
+  - if: $CI_PIPELINE_SOURCE =~ /^(trigger|api|schedule)$/
+  interruptible: false
+
+notify_on_schedule_failure:
+  stage: notify
+  needs: [ trigger-nightly ]
+  tags:
+  - fp
+  variables:
+    MATTERMOST_NOTIFICATION_USERS: "@jung @robbertkrebbers"
+    NOTIFICATION_MESSAGE: "❌ **Nightly CI failed**"
+  script:
+    - git clone https://gitlab-ci-token:${CI_JOB_TOKEN}@gitlab.mpi-sws.org/iris/ci.git ci -b opam2 --depth 1
+    - ci/send-notification.sh
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
+      when: on_failure

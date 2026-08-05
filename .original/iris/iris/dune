@@ -1,0 +1,6 @@
+(include_subdirs qualified)
+(rocq.theory
+ (name iris)
+ (package rocq-iris)
+ (generate_project_file)
+ (theories Stdlib Ltac2 stdpp))

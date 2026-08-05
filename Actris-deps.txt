@@ -1,0 +1,121 @@
+Actris.Channel.Channel -> Actris.Channel.Proto, Actris.Utils.Llist, iris.heap_lang.lib.spin_lock, iris.heap_lang.notation, iris.heap_lang.primitive_laws, iris.heap_lang.proofmode
+Actris.Channel.ProofMode -> Actris.Channel.Channel, iris.heap_lang.notation, iris.heap_lang.proofmode, iris.proofmode.reduction, iris.proofmode.rocq_tactics, iris.proofmode.spec_patterns
+Actris.Channel.Proto -> Actris.Channel.ProtoModel, iris.algebra.excl_auth, iris.base_logic.lib, iris.program_logic.language, iris.proofmode.proofmode
+Actris.Channel.ProtoModel -> Actris.Utils.CofeSolver2, iris.base_logic.base_logic, iris.proofmode.proofmode
+Actris.Examples.Basics -> Actris.Channel.ProofMode, Actris.Utils.Contribution, iris.heap_lang.lib
+Actris.Examples.Equivalence -> Actris.Channel.Channel, Actris.Channel.ProofMode
+Actris.Examples.ListRev -> Actris.Channel.Channel, Actris.Channel.ProofMode, Actris.Channel.Proto, Actris.Utils.Llist, iris.proofmode.proofmode
+Actris.Examples.MapReduce -> Actris.Channel.ProofMode, Actris.Examples.ParMap, Actris.Examples.SortFg, Actris.Utils.Compare, Actris.Utils.Contribution, Actris.Utils.Group, Actris.Utils.Llist, iris.algebra.gmultiset
+Actris.Examples.ParMap -> Actris.Channel.ProofMode, Actris.Utils.Contribution, Actris.Utils.Llist, iris.algebra.gmultiset, iris.heap_lang.lib
+Actris.Examples.Pizza -> Actris.Channel.ProofMode, Actris.Utils.Llist, iris.heap_lang.lib, stdpp.list
+Actris.Examples.Rpc -> Actris.Channel.ProofMode, iris.heap_lang.proofmode
+Actris.Examples.Sort -> Actris.Channel.ProofMode, Actris.Utils.Compare, Actris.Utils.Llist, stdpp.sorting
+Actris.Examples.SortBrDel -> Actris.Channel.ProofMode, Actris.Examples.Sort, stdpp.sorting
+Actris.Examples.SortFg -> Actris.Channel.ProofMode, Actris.Utils.Compare, Actris.Utils.Llist, iris.heap_lang.assert, stdpp.sorting
+Actris.Examples.Subprotocols -> Actris.Channel.Channel, Actris.Channel.ProofMode, Actris.Channel.Proto, iris.proofmode.proofmode
+Actris.Examples.SwapMapper -> Actris.Channel.Channel, Actris.Channel.ProofMode, Actris.Channel.Proto, Actris.Examples.SortFg, Actris.Utils.Llist, iris.heap_lang.notation, iris.proofmode.proofmode
+Actris.LinearActris.Algebra.Multiset -> Actris.LinearActris.Prelude.Prelude, iris.algebra.list, iris.bi.sbi, iris.bi.sbi_unfold, iris.proofmode.proofmode
+Actris.LinearActris.BaseLogic.AProp -> Actris.LinearActris.BaseLogic.LinPred, Actris.LinearActris.BaseLogic.MiniProt, Actris.LinearActris.Lang.Lang, iris.algebra.cofe_solver, iris.algebra.excl, iris.algebra.gmap
+Actris.LinearActris.BaseLogic.Adequacy -> Actris.LinearActris.BaseLogic.CGraph, Actris.LinearActris.BaseLogic.Wp, Actris.LinearActris.Lang.Metatheory
+Actris.LinearActris.BaseLogic.CGraph -> Actris.LinearActris.Algebra.Multiset, Actris.LinearActris.BaseLogic.UForests, iris.algebra.gmap, iris.proofmode.proofmode, iris.si_logic.bi
+Actris.LinearActris.BaseLogic.LinPred -> Actris.LinearActris.Prelude.Prelude, iris.algebra.cmra, iris.proofmode.proofmode, iris.si_logic.bi
+Actris.LinearActris.BaseLogic.MiniProt -> Actris.LinearActris.Prelude.Prelude, iris.bi.bi, iris.bi.sbi_unfold
+Actris.LinearActris.BaseLogic.ProofMode -> Actris.LinearActris.BaseLogic.Wp, iris.proofmode.reduction, iris.proofmode.rocq_tactics
+Actris.LinearActris.BaseLogic.UForests -> Actris.LinearActris.Prelude.Prelude, stdpp.fin_sets, stdpp.finite, stdpp.gmap
+Actris.LinearActris.BaseLogic.Wp -> Actris.LinearActris.BaseLogic.WpPrim, Actris.LinearActris.Lang.Metatheory
+Actris.LinearActris.BaseLogic.WpPrim -> Actris.LinearActris.Algebra.Multiset, Actris.LinearActris.BaseLogic.AProp, Actris.LinearActris.BaseLogic.CGraph, Actris.LinearActris.Lang.Metatheory
+Actris.LinearActris.Examples.Assert -> Actris.LinearActris.BaseLogic.ProofMode, Actris.LinearActris.Lang.Notation
+Actris.LinearActris.Examples.Basics -> Actris.LinearActris.SessionLogic.ProofMode
+Actris.LinearActris.Examples.Compare -> Actris.LinearActris.Lang.Notation, Actris.LinearActris.SessionLogic.ProofMode
+Actris.LinearActris.Examples.ListRev -> Actris.LinearActris.Examples.Llist, Actris.LinearActris.SessionLogic.ProofMode, iris.proofmode.proofmode
+Actris.LinearActris.Examples.Llist -> Actris.LinearActris.BaseLogic.ProofMode, Actris.LinearActris.Lang.Notation
+Actris.LinearActris.Examples.Prots -> Actris.LinearActris.SessionLogic.ProofMode, iris.proofmode.proofmode
+Actris.LinearActris.Examples.Sort -> Actris.LinearActris.Examples.Compare, Actris.LinearActris.Examples.Llist, Actris.LinearActris.SessionLogic.ProofMode, stdpp.sorting
+Actris.LinearActris.Examples.SortBrDel -> Actris.LinearActris.Examples.Compare, Actris.LinearActris.Examples.Llist, Actris.LinearActris.Examples.Sort, Actris.LinearActris.SessionLogic.ProofMode, stdpp.sorting
+Actris.LinearActris.Examples.SortFg -> linear_actris.examples, stdpp.sorting
+Actris.LinearActris.Examples.Tour -> Actris.LinearActris.Examples.Assert, Actris.LinearActris.SessionLogic.ProofMode
+Actris.LinearActris.Lang.Lang -> Actris.LinearActris.Prelude.Prelude, iris.algebra.ofe, stdpp.binders, stdpp.gmap, stdpp.strings
+Actris.LinearActris.Lang.Metatheory -> Actris.LinearActris.Lang.Lang
+Actris.LinearActris.Lang.Notation -> Actris.LinearActris.Lang.Lang
+Actris.LinearActris.LogRel.Contexts -> Actris.LinearActris.LogRel.SubtypingRules, Actris.LinearActris.LogRel.TermTypes, iris.algebra.list, iris.bi.lib.core, iris.proofmode.proofmode
+Actris.LinearActris.LogRel.Examples.ComputeService -> Actris.LinearActris.LogRel.SessionTypingRules, Actris.LinearActris.SessionLogic.ProofMode
+Actris.LinearActris.LogRel.Examples.Pair -> Actris.LinearActris.LogRel.SessionTypingRules, Actris.LinearActris.LogRel.TermTypingRules, Actris.LinearActris.SessionLogic.ProofMode
+Actris.LinearActris.LogRel.Examples.RecSubtyping -> Actris.LinearActris.LogRel.SubtypingRules, Actris.LinearActris.SessionLogic.ProofMode
+Actris.LinearActris.LogRel.Model -> Actris.LinearActris.SessionLogic.ProofMode, Actris.LinearActris.SessionLogic.TeleImp, iris.algebra.ofe
+Actris.LinearActris.LogRel.Operators -> Actris.LinearActris.Lang.Lang, Actris.LinearActris.LogRel.Subtyping, Actris.LinearActris.LogRel.TermTypes
+Actris.LinearActris.LogRel.SessionTypes -> Actris.LinearActris.LogRel.Model, Actris.LinearActris.LogRel.Telescopes, iris.algebra.gmap
+Actris.LinearActris.LogRel.SessionTypingRules -> Actris.LinearActris.Lang.Metatheory, Actris.LinearActris.LogRel.SessionTypes, Actris.LinearActris.LogRel.TermTypingRules, Actris.LinearActris.SessionLogic.ProofMode, iris.bi.lib.core
+Actris.LinearActris.LogRel.Subtyping -> Actris.LinearActris.LogRel.Model, Actris.LinearActris.LogRel.TermTypes
+Actris.LinearActris.LogRel.SubtypingRules -> Actris.LinearActris.LogRel.SessionTypes, Actris.LinearActris.LogRel.Subtyping, Actris.LinearActris.LogRel.TermTypes, iris.base_logic.lib.invariants, iris.bi.lib.core, iris.proofmode.proofmode
+Actris.LinearActris.LogRel.Telescopes -> Actris.LinearActris.LogRel.Model, stdpp.base, stdpp.tactics, stdpp.telescopes
+Actris.LinearActris.LogRel.TermTypes -> Actris.LinearActris.LogRel.Model, iris.bi.lib.core
+Actris.LinearActris.LogRel.TermTypingJudgment -> Actris.LinearActris.BaseLogic.Adequacy, Actris.LinearActris.Lang.Metatheory, Actris.LinearActris.LogRel.Contexts, Actris.LinearActris.LogRel.TermTypes, iris.proofmode.proofmode
+Actris.LinearActris.LogRel.TermTypingRules -> Actris.LinearActris.Lang.Metatheory, Actris.LinearActris.LogRel.Operators, Actris.LinearActris.LogRel.SubtypingRules, Actris.LinearActris.LogRel.TermTypingJudgment, Actris.LinearActris.SessionLogic.ProofMode, iris.bi.lib.core
+Actris.LinearActris.Prelude.Prelude -> iris.algebra.list, iris.bi.bi, iris.prelude.options, stdpp.ssreflect
+Actris.LinearActris.SessionLogic.Imp -> Actris.LinearActris.SessionLogic.Sessions
+Actris.LinearActris.SessionLogic.ProofMode -> Actris.LinearActris.SessionLogic.TeleImp, iris.proofmode.reduction, iris.proofmode.rocq_tactics, iris.proofmode.spec_patterns
+Actris.LinearActris.SessionLogic.Sessions -> Actris.LinearActris.SessionLogic.Sub
+Actris.LinearActris.SessionLogic.Sub -> Actris.LinearActris.BaseLogic.ProofMode, Actris.LinearActris.Lang.Notation
+Actris.LinearActris.SessionLogic.TeleImp -> Actris.LinearActris.SessionLogic.Imp
+Actris.LinkingActris.Examples.BasicExamples -> Actris.LinkingActris.Logic.Adequacy, Actris.LinkingActris.Logic.ProofMode, iris.heap_lang.lib, stdpp.sorting
+Actris.LinkingActris.Examples.HigherOrder -> Actris.LinkingActris.Logic.Adequacy, Actris.LinkingActris.Logic.ProofMode, iris.heap_lang.lib, stdpp.sorting
+Actris.LinkingActris.Examples.InsertionSortAll -> Actris.LinkingActris.Logic.Adequacy, Actris.LinkingActris.Logic.ProofMode, iris.heap_lang.lib, stdpp.sorting
+Actris.LinkingActris.Examples.InsertionSortOne -> Actris.LinkingActris.Logic.Adequacy, Actris.LinkingActris.Logic.ProofMode, iris.heap_lang.lib, stdpp.sorting
+Actris.LinkingActris.Examples.Introduction -> Actris.LinkingActris.Logic.Adequacy, Actris.LinkingActris.Logic.ProofMode, iris.heap_lang.lib, stdpp.sorting
+Actris.LinkingActris.Examples.Invariants -> Actris.LinkingActris.Logic.ProofMode, iris.base_logic.lib.invariants, iris.base_logic.lib.token, iris.heap_lang.lib, iris.program_logic.atomic
+Actris.LinkingActris.Examples.Queues -> Actris.LinkingActris.Logic.AtomicArrayQueue, iris.base_logic.lib.ghost_var, iris.base_logic.lib.invariants, iris.base_logic.lib.token, stdpp.sorting
+Actris.LinkingActris.Logic.Adequacy -> Actris.LinkingActris.Logic.Channel, iris.heap_lang.adequacy, iris.prelude.options
+Actris.LinkingActris.Logic.AtomicArrayQueue -> Actris.LinkingActris.Logic.TimeReceipts, iris.base_logic.lib, iris.heap_lang.array, iris.heap_lang.notation, iris.heap_lang.proofmode, iris.prelude.options, iris.program_logic.atomic
+Actris.LinkingActris.Logic.AtomicChannel -> Actris.LinkingActris.Logic.AtomicLQueue, iris.prelude.options
+Actris.LinkingActris.Logic.AtomicLQueue -> Actris.LinkingActris.Logic.AtomicSimpleQueue, Actris.LinkingActris.Logic.TimeReceipts, iris.algebra.auth, iris.algebra.gmultiset, iris.base_logic.lib, iris.prelude.options
+Actris.LinkingActris.Logic.AtomicSimpleQueue -> Actris.LinkingActris.Logic.TimeReceipts, iris.base_logic.lib, iris.heap_lang.array, iris.heap_lang.notation, iris.heap_lang.proofmode, iris.prelude.options, iris.program_logic.atomic
+Actris.LinkingActris.Logic.Channel -> Actris.LinkingActris.Logic.AtomicChannel, Actris.LinkingActris.Logic.Pairing, Actris.LinkingActris.Logic.Proto, Actris.LinkingActris.Logic.TimeReceipts, iris.algebra.excl_auth, iris.base_logic.invariants, iris.bi.lib.atomic, iris.heap_lang.notation, iris.heap_lang.proofmode, iris.prelude.options
+Actris.LinkingActris.Logic.Pairing -> iris.algebra.auth, iris.algebra.gmultiset, iris.algebra.gset, iris.base_logic.lib, iris.bi.lib.atomic, iris.prelude.options, iris.proofmode.proofmode
+Actris.LinkingActris.Logic.ProofMode -> Actris.LinkingActris.Logic.Channel, iris.heap_lang.notation, iris.heap_lang.proofmode, iris.proofmode.reduction, iris.proofmode.rocq_tactics, iris.proofmode.spec_patterns
+Actris.LinkingActris.Logic.Proto -> Actris.Channel.Proto, iris.proofmode.proofmode
+Actris.LinkingActris.Logic.TimeReceipts -> iris.algebra.auth, iris.base_logic.lib, iris.heap_lang.primitive_laws, iris.prelude.options, iris.program_logic.atomic, iris.proofmode.proofmode
+Actris.LogRel.Contexts -> Actris.LogRel.SubtypingRules, Actris.LogRel.TermTypes, iris.algebra.list, iris.bi.lib.core, iris.proofmode.proofmode
+Actris.LogRel.Examples.ChoiceSubtyping -> Actris.Channel.ProofMode, Actris.LogRel.SubtypingRules
+Actris.LogRel.Examples.ComputeClientList -> Actris.Channel.ProofMode, Actris.LinearActris.LogRel.Examples.ComputeService, Actris.LogRel.Lib.List, Actris.LogRel.Lib.ParStart, Actris.LogRel.Napp, Actris.LogRel.SessionTypingRules, Actris.Utils.Llist, iris.algebra.frac, iris.heap_lang.metatheory
+Actris.LogRel.Examples.ComputeService -> Actris.Channel.ProofMode, Actris.LogRel.Lib.ParStart, Actris.LogRel.SessionTypingRules, iris.heap_lang.metatheory
+Actris.LogRel.Examples.Mapper -> Actris.Channel.ProofMode, Actris.LogRel.SessionTypingRules, Actris.LogRel.TermTypingRules
+Actris.LogRel.Examples.MapperList -> Actris.Channel.ProofMode, Actris.LogRel.Lib.List, Actris.LogRel.Lib.ParStart, Actris.LogRel.Napp, Actris.LogRel.SessionTypingRules, Actris.Utils.Llist
+Actris.LogRel.Examples.Pair -> Actris.LogRel.SessionTypingRules, Actris.LogRel.TermTypingRules, iris.proofmode.proofmode
+Actris.LogRel.Examples.ParRecv -> Actris.Channel.ProofMode, Actris.LogRel.SessionTypes, Actris.LogRel.TermTypingJudgment, iris.algebra.auth, iris.algebra.excl, iris.algebra.frac, iris.algebra.updates, iris.heap_lang.lib.par, iris.heap_lang.lib.spin_lock
+Actris.LogRel.Examples.RecSubtyping -> Actris.Channel.ProofMode, Actris.LogRel.SubtypingRules
+Actris.LogRel.Lib.List -> Actris.Channel.ProofMode, Actris.LogRel.TermTypes, Actris.Utils.Llist
+Actris.LogRel.Lib.Mutex -> Actris.Channel.ProofMode, Actris.LogRel.Subtyping, Actris.LogRel.TermTypes, Actris.LogRel.TermTypingJudgment, iris.heap_lang.lib.spin_lock, iris.heap_lang.metatheory
+Actris.LogRel.Lib.ParStart -> Actris.Channel.ProofMode, Actris.LogRel.SessionTypingRules, Actris.LogRel.TermTypingRules
+Actris.LogRel.Model -> Actris.Channel.Channel, iris.algebra.ofe
+Actris.LogRel.Napp -> Actris.Channel.ProofMode, Actris.LogRel.SessionTypes, Actris.LogRel.SubtypingRules, Actris.LogRel.TermTypingRules
+Actris.LogRel.Operators -> Actris.LogRel.TermTypes, iris.heap_lang.proofmode
+Actris.LogRel.SessionTypes -> Actris.Channel.Channel, Actris.LogRel.Model, Actris.LogRel.Telescopes, iris.algebra.gmap
+Actris.LogRel.SessionTypingRules -> Actris.Channel.ProofMode, Actris.LogRel.SessionTypes, Actris.LogRel.TermTypes, Actris.LogRel.TermTypingJudgment, Actris.LogRel.TermTypingRules, Actris.Utils.Switch, iris.bi.lib.core, iris.heap_lang.lib.assert, iris.heap_lang.metatheory, stdpp.pretty
+Actris.LogRel.Subtyping -> Actris.LogRel.Model, Actris.LogRel.TermTypes
+Actris.LogRel.SubtypingRules -> Actris.LogRel.SessionTypes, Actris.LogRel.Subtyping, Actris.LogRel.TermTypes, iris.base_logic.lib.invariants, iris.bi.lib.core, iris.proofmode.proofmode
+Actris.LogRel.Telescopes -> Actris.LogRel.Model, stdpp.base, stdpp.tactics, stdpp.telescopes
+Actris.LogRel.TermTypes -> Actris.Channel.Channel, Actris.LogRel.Model, iris.base_logic.lib.invariants, iris.bi.lib.core, iris.heap_lang.lib
+Actris.LogRel.TermTypingJudgment -> Actris.LogRel.Contexts, Actris.LogRel.TermTypes, iris.heap_lang.adequacy, iris.heap_lang.metatheory, iris.proofmode.proofmode
+Actris.LogRel.TermTypingRules -> Actris.Channel.ProofMode, Actris.LogRel.Operators, Actris.LogRel.SubtypingRules, Actris.LogRel.TermTypingJudgment, iris.base_logic.lib.invariants, iris.bi.lib.core, iris.heap_lang.lib.par, iris.heap_lang.metatheory
+Actris.MiniActris.Base -> iris.base_logic.lib.invariants, iris.base_logic.lib.token, iris.heap_lang.lib.assert, iris.heap_lang.notation, iris.heap_lang.proofmode
+Actris.MiniActris.Imp -> Actris.MiniActris.Session, iris.heap_lang.lib.assert
+Actris.MiniActris.SendClose -> Actris.MiniActris.Sub, iris.heap_lang.lib.assert
+Actris.MiniActris.Session -> Actris.MiniActris.Sub, iris.heap_lang.lib.assert
+Actris.MiniActris.Sub -> Actris.MiniActris.Base
+Actris.MiniActris.SymClose -> Actris.MiniActris.Sub, iris.base_logic.lib.invariants, iris.base_logic.lib.token
+Actris.Multris.Channel.Channel -> Actris.Multris.Channel.Proto, Actris.Multris.Channel.ProtoModel, Actris.Multris.Utils.Matrix, iris.algebra.excl_auth, iris.algebra.gmap, iris.algebra.gmap_view, iris.base_logic.lib.invariants, iris.heap_lang.notation, iris.heap_lang.primitive_laws, iris.heap_lang.proofmode
+Actris.Multris.Channel.ProofMode -> Actris.Multris.Channel.Channel, Actris.Multris.Channel.ProtoModel, iris.algebra.gmap, iris.heap_lang.notation, iris.heap_lang.proofmode, iris.proofmode.reduction, iris.proofmode.rocq_tactics, iris.proofmode.spec_patterns
+Actris.Multris.Channel.Proto -> Actris.Multris.Channel.ProtoModel, iris.algebra.excl_auth, iris.algebra.gmap, iris.algebra.gmap_view, iris.base_logic.lib, iris.program_logic.language, iris.proofmode.proofmode
+Actris.Multris.Channel.ProtoModel -> Actris.Multris.Utils.CofeSolver2, iris.base_logic.base_logic, iris.proofmode.proofmode
+Actris.Multris.Examples.Basics -> Actris.Multris.Channel.ProofMode
+Actris.Multris.Examples.LeaderElection -> Actris.Multris.Channel.ProofMode, iris.heap_lang.adequacy, iris.heap_lang.lib.assert
+Actris.Multris.Examples.ThreeBuyer -> Actris.Multris.Channel.ProofMode
+Actris.Multris.Examples.TwoBuyer -> Actris.Multris.Channel.ProofMode
+Actris.Multris.Utils.CofeSolver2 -> iris.algebra.cofe_solver
+Actris.Multris.Utils.Matrix -> iris.bi.big_op, iris.heap_lang.notation, iris.heap_lang.primitive_laws, iris.heap_lang.proofmode
+Actris.Utils.CofeSolver2 -> iris.algebra.cofe_solver
+Actris.Utils.Compare -> iris.heap_lang.lang, iris.heap_lang.notation, iris.heap_lang.proofmode
+Actris.Utils.Contribution -> iris.algebra.auth, iris.algebra.csum, iris.algebra.excl, iris.algebra.gmultiset, iris.algebra.local_updates, iris.algebra.numbers, iris.base_logic.base_logic, iris.base_logic.lib, iris.proofmode.proofmode
+Actris.Utils.Group -> Stdlib.SetoidPermutation, stdpp.prelude
+Actris.Utils.Llist -> iris.heap_lang.notation, iris.heap_lang.proofmode, iris.heap_lang.unwrap
+Actris.Utils.Switch -> iris.heap_lang.assert, iris.heap_lang.lang, iris.heap_lang.metatheory, iris.heap_lang.notation, iris.heap_lang.proofmode, stdpp.pretty

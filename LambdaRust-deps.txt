@@ -1,0 +1,73 @@
+LambdaRust.Lang.Adequacy -> LambdaRust.Lang.Heap, LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode, iris.algebra.auth, iris.program_logic.adequacy, iris.program_logic.weakestpre
+LambdaRust.Lang.Heap -> LambdaRust.Lang.Lang, iris.algebra.agree, iris.algebra.auth, iris.algebra.big_op, iris.algebra.cmra_big_op, iris.algebra.csum, iris.algebra.excl, iris.algebra.frac, iris.algebra.gmap, iris.algebra.numbers, iris.base_logic.lib, iris.bi.fractional, iris.proofmode.proofmode, stdpp.coPset
+LambdaRust.Lang.Lang -> iris.program_logic.ectx_language, iris.program_logic.ectxi_language, iris.program_logic.language, stdpp.binders, stdpp.gmap, stdpp.strings
+LambdaRust.Lang.Lib.Arc -> LambdaRust.Lang.Lang, LambdaRust.Lang.Lib.NewDelete, LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode, iris.algebra.auth, iris.algebra.csum, iris.algebra.excl, iris.algebra.frac, iris.algebra.numbers, iris.base_logic.lib.invariants, iris.bi.fractional, iris.program_logic.weakestpre, iris.proofmode.proofmode
+LambdaRust.Lang.Lib.Lock -> LambdaRust.Lang.Lang, LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode, iris.algebra.excl, iris.program_logic.weakestpre, iris.proofmode.proofmode
+LambdaRust.Lang.Lib.Memcpy -> LambdaRust.Lang.Heap, LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode
+LambdaRust.Lang.Lib.NewDelete -> LambdaRust.Lang.Heap, LambdaRust.Lang.Lib.Memcpy, LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode
+LambdaRust.Lang.Lib.Spawn -> LambdaRust.Lang.Lang, LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode, iris.algebra.excl, iris.base_logic.lib.invariants, iris.program_logic.weakestpre, iris.proofmode.proofmode
+LambdaRust.Lang.Lib.Swap -> LambdaRust.Lang.Heap, LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode
+LambdaRust.Lang.Lib.Tests -> LambdaRust.Lang.Lang, LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode, iris.program_logic.weakestpre, iris.proofmode.proofmode
+LambdaRust.Lang.Lifting -> LambdaRust.Lang.Heap, LambdaRust.Lang.Lang, LambdaRust.Lang.Tactics, iris.program_logic.ectx_lifting, iris.program_logic.weakestpre, iris.proofmode.proofmode
+LambdaRust.Lang.Notation -> LambdaRust.Lang.Lang
+LambdaRust.Lang.ProofMode -> LambdaRust.Lang.Lifting, LambdaRust.Lang.Tactics, iris.program_logic.lifting, iris.program_logic.weakestpre, iris.proofmode.proofmode, iris.proofmode.reduction, iris.proofmode.rocq_tactics
+LambdaRust.Lang.Races -> LambdaRust.Lang.Tactics, iris.program_logic.adequacy, stdpp.gmap
+LambdaRust.Lang.Tactics -> LambdaRust.Lang.Lang, stdpp.fin_maps
+LambdaRust.Typing.Base -> LambdaRust.Lang.Lib.NewDelete, LambdaRust.Lang.ProofMode, stdpp.namespaces
+LambdaRust.Typing.Bool -> LambdaRust.Typing.Programs, LambdaRust.Typing.Type, iris.proofmode.proofmode
+LambdaRust.Typing.Borrow -> LambdaRust.Lang.ProofMode, LambdaRust.Typing.LftContexts, LambdaRust.Typing.Own, LambdaRust.Typing.Programs, LambdaRust.Typing.ShrBor, LambdaRust.Typing.TypeContext, LambdaRust.Typing.UniqBor, iris.proofmode.proofmode
+LambdaRust.Typing.Cont -> LambdaRust.Typing.Programs, LambdaRust.Typing.Type, iris.proofmode.proofmode
+LambdaRust.Typing.ContContext -> LambdaRust.Lang.Notation, LambdaRust.Typing.LftContexts, LambdaRust.Typing.Type, LambdaRust.Typing.TypeContext, iris.proofmode.proofmode
+LambdaRust.Typing.Examples.Fixpoint -> LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Examples.GetX -> LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Examples.InitProd -> LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Examples.LazyLft -> LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Examples.Nonlexical -> LambdaRust.Typing.Typing, iris.proofmode.proofmode, lrust.typing.lib
+LambdaRust.Typing.Examples.Rebor -> LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Examples.Unbox -> LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Fixpoint -> LambdaRust.Lang.ProofMode, LambdaRust.Typing.Bool, LambdaRust.Typing.LftContexts, LambdaRust.Typing.Type
+LambdaRust.Typing.Function -> LambdaRust.Typing.Cont, LambdaRust.Typing.Own, LambdaRust.Typing.Programs, LambdaRust.Typing.Type, iris.algebra.list, iris.algebra.vector, iris.proofmode.proofmode
+LambdaRust.Typing.Int -> LambdaRust.Typing.Bool, LambdaRust.Typing.Programs, LambdaRust.Typing.Type, iris.proofmode.proofmode
+LambdaRust.Typing.LftContexts -> LambdaRust.Lang.ProofMode, LambdaRust.Typing.Base, LambdaRustLifetimeLogic.FracBorrow, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Arc -> LambdaRust.Lang.Lib.Arc, LambdaRust.Lang.Lib.Memcpy, LambdaRust.Typing.Lib.Option, LambdaRust.Typing.Type, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.AtBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Brandedvec -> LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode, LambdaRust.Typing.Lib.Option, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.Meta, iris.algebra.auth, iris.algebra.numbers, iris.proofmode.proofmode, lrust.lang.lib
+LambdaRust.Typing.Lib.Cell -> LambdaRust.Lang.Lib.Memcpy, LambdaRust.Typing.Type, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.DivergingStatic -> LambdaRust.Typing.Type, LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.FakeShared -> LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Ghostcell -> LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.Meta, iris.algebra.agree, iris.algebra.coPset, iris.algebra.csum, iris.algebra.excl, iris.algebra.frac, iris.bi.lib, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Join -> LambdaRust.Lang.Lib.Spawn, LambdaRust.Typing.Type, LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Mutex.Mutex -> LambdaRust.Lang.Lib.Lock, LambdaRust.Lang.Lib.Memcpy, LambdaRust.Typing.Lib.Option, LambdaRust.Typing.Type, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Mutex.Mutexguard -> LambdaRust.Lang.Lib.Lock, LambdaRust.Lang.Lib.Memcpy, LambdaRust.Typing.Lib.Mutex.Mutex, LambdaRust.Typing.Lib.Option, LambdaRust.Typing.Type, LambdaRust.Typing.Typing, LambdaRust.Typing.Util, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Option -> LambdaRust.Typing.Typing, iris.proofmode.proofmode, lrust.typing.lib
+LambdaRust.Typing.Lib.Panic -> LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Rc.Rc -> LambdaRust.Lang.Lib.Memcpy, LambdaRust.Typing.Lib.Option, LambdaRust.Typing.Type, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.excl, iris.algebra.frac, iris.algebra.numbers, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Rc.Weak -> LambdaRust.Lang.Lib.Memcpy, LambdaRust.Typing.Lib.Option, LambdaRust.Typing.Lib.Rc.Rc, LambdaRust.Typing.Type, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.algebra.numbers, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Refcell.Ref -> LambdaRust.Typing.Lib.Refcell.Refcell, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Refcell.RefCode -> LambdaRust.Typing.Lib.Refcell.Ref, LambdaRust.Typing.Lib.Refcell.Refcell, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.Lifetime, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.algebra.numbers, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Refcell.Refcell -> LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.algebra.numbers, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Refcell.RefcellCode -> LambdaRust.Lang.Lib.Memcpy, LambdaRust.Typing.Lib.Option, LambdaRust.Typing.Lib.Refcell.Ref, LambdaRust.Typing.Lib.Refcell.Refcell, LambdaRust.Typing.Lib.Refcell.Refmut, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Refcell.Refmut -> LambdaRust.Typing.Lib.Refcell.Refcell, LambdaRust.Typing.Typing, LambdaRust.Typing.Util, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Refcell.RefmutCode -> LambdaRust.Typing.Lib.Refcell.Refcell, LambdaRust.Typing.Lib.Refcell.Refmut, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.algebra.numbers, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Rwlock.Rwlock -> LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.AtBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.excl, iris.algebra.frac, iris.algebra.numbers, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Rwlock.RwlockCode -> LambdaRust.Lang.Lib.Memcpy, LambdaRust.Typing.Lib.Option, LambdaRust.Typing.Lib.Rwlock.Rwlock, LambdaRust.Typing.Lib.Rwlock.Rwlockreadguard, LambdaRust.Typing.Lib.Rwlock.Rwlockwriteguard, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Rwlock.RwlockReadGuardCode -> LambdaRust.Typing.Lib.Rwlock.Rwlock, LambdaRust.Typing.Lib.Rwlock.Rwlockreadguard, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.Lifetime, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.algebra.numbers, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Rwlock.RwlockWriteGuardCode -> LambdaRust.Typing.Lib.Rwlock.Rwlock, LambdaRust.Typing.Lib.Rwlock.Rwlockwriteguard, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Rwlock.Rwlockreadguard -> LambdaRust.Typing.Lib.Rwlock.Rwlock, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Rwlock.Rwlockwriteguard -> LambdaRust.Typing.Lib.Rwlock.Rwlock, LambdaRust.Typing.Typing, LambdaRust.Typing.Util, LambdaRustLifetimeLogic.NaBorrow, iris.algebra.agree, iris.algebra.auth, iris.algebra.csum, iris.algebra.frac, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Spawn -> LambdaRust.Lang.Lib.Spawn, LambdaRust.Typing.Type, LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.Swap -> LambdaRust.Lang.Lib.Swap, LambdaRust.Typing.Typing, iris.proofmode.proofmode
+LambdaRust.Typing.Lib.TakeMut -> LambdaRust.Lang.Lib.Memcpy, LambdaRust.Typing.Type, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.NaBorrow, iris.proofmode.proofmode
+LambdaRust.Typing.Own -> LambdaRust.Lang.Lib.Memcpy, LambdaRust.Typing.Programs, LambdaRust.Typing.Type, LambdaRust.Typing.TypeContext, LambdaRust.Typing.Uninit, LambdaRust.Typing.Util, iris.proofmode.proofmode
+LambdaRust.Typing.Product -> LambdaRust.Typing.LftContexts, LambdaRust.Typing.Type, iris.algebra.list, iris.algebra.numbers, iris.proofmode.proofmode
+LambdaRust.Typing.ProductSplit -> LambdaRust.Typing.LftContexts, LambdaRust.Typing.Own, LambdaRust.Typing.Product, LambdaRust.Typing.ShrBor, LambdaRust.Typing.Type, LambdaRust.Typing.TypeContext, LambdaRust.Typing.UniqBor, iris.algebra.numbers, iris.proofmode.proofmode
+LambdaRust.Typing.Programs -> LambdaRust.Lang.Lib.Memcpy, LambdaRust.Lang.ProofMode, LambdaRust.Typing.ContContext, LambdaRust.Typing.LftContexts, LambdaRust.Typing.Type, LambdaRust.Typing.TypeContext
+LambdaRust.Typing.ShrBor -> LambdaRust.Typing.LftContexts, LambdaRust.Typing.Programs, LambdaRust.Typing.Type, LambdaRust.Typing.TypeContext, iris.proofmode.proofmode
+LambdaRust.Typing.Soundness -> LambdaRust.Lang.Adequacy, LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode, LambdaRust.Lang.Races, LambdaRust.Typing.Typing, LambdaRustLifetimeLogic.FracBorrow, LambdaRustLifetimeLogic.Lifetime, iris.algebra.frac, iris.base_logic.lib.na_invariants, iris.proofmode.proofmode
+LambdaRust.Typing.Sum -> LambdaRust.Typing.LftContexts, LambdaRust.Typing.Type, iris.algebra.list, iris.bi.fractional, iris.proofmode.proofmode
+LambdaRust.Typing.Type -> LambdaRust.Lang.Notation, LambdaRust.Lang.ProofMode, LambdaRust.Typing.Base, LambdaRust.Typing.LftContexts, LambdaRustLifetimeLogic.FracBorrow, iris.algebra.numbers, iris.base_logic.lib.na_invariants
+LambdaRust.Typing.TypeContext -> LambdaRust.Typing.LftContexts, LambdaRust.Typing.Type, iris.proofmode.proofmode
+LambdaRust.Typing.TypeSum -> LambdaRust.Lang.Lib.Memcpy, LambdaRust.Typing.LftContexts, LambdaRust.Typing.Own, LambdaRust.Typing.Product, LambdaRust.Typing.Programs, LambdaRust.Typing.ShrBor, LambdaRust.Typing.Sum, LambdaRust.Typing.TypeContext, LambdaRust.Typing.Uninit, LambdaRust.Typing.UniqBor, iris.proofmode.proofmode
+LambdaRust.Typing.Typing -> LambdaRust.Lang.Lib.Memcpy, LambdaRust.Lang.Notation, LambdaRust.Lang.Tactics, LambdaRust.Typing.Bool, LambdaRust.Typing.Borrow, LambdaRust.Typing.Cont, LambdaRust.Typing.ContContext, LambdaRust.Typing.Fixpoint, LambdaRust.Typing.Function, LambdaRust.Typing.Int, LambdaRust.Typing.LftContexts, LambdaRust.Typing.Own, LambdaRust.Typing.Product, LambdaRust.Typing.ProductSplit, LambdaRust.Typing.Programs, LambdaRust.Typing.ShrBor, LambdaRust.Typing.Sum, LambdaRust.Typing.Type, LambdaRust.Typing.TypeContext, LambdaRust.Typing.TypeSum, LambdaRust.Typing.Uninit, LambdaRust.Typing.UniqBor
+LambdaRust.Typing.Uninit -> LambdaRust.Typing.Product, LambdaRust.Typing.Type, iris.proofmode.proofmode
+LambdaRust.Typing.UniqBor -> LambdaRust.Lang.Heap, LambdaRust.Typing.LftContexts, LambdaRust.Typing.Programs, LambdaRust.Typing.Type, LambdaRust.Typing.TypeContext, LambdaRust.Typing.Util, iris.proofmode.proofmode
+LambdaRust.Typing.Util -> LambdaRust.Typing.Type, iris.proofmode.proofmode

@@ -1,12 +1,58 @@
 {
-  "repo": {
-    "project": "iris%2Firis",
-    "apiBase": "https://gitlab.mpi-sws.org/api/v4",
-    "webBase": "https://gitlab.mpi-sws.org/iris/iris"
-  },
+  "repos": [
+    {
+      "id": "iris",
+      "project": "iris%2Firis",
+      "apiBase": "https://gitlab.mpi-sws.org/api/v4",
+      "webBase": "https://gitlab.mpi-sws.org/iris/iris",
+      "revisionFile": "ROCQ_REVISION",
+      "localPath": "/home/srghma/projects/iris"
+    },
+    {
+      "id": "lambda-rust",
+      "project": "iris%2Flambda-rust",
+      "apiBase": "https://gitlab.mpi-sws.org/api/v4",
+      "webBase": "https://gitlab.mpi-sws.org/iris/lambda-rust",
+      "revisionFile": "LAMBDA_RUST_REVISION",
+      "localPath": "/home/srghma/projects/lambda-rust"
+    },
+    {
+      "id": "actris",
+      "project": "iris%2Factris",
+      "apiBase": "https://gitlab.mpi-sws.org/api/v4",
+      "webBase": "https://gitlab.mpi-sws.org/iris/actris",
+      "revisionFile": "ACTRIS_REVISION",
+      "localPath": "/home/srghma/projects/actris"
+    },
+    {
+      "id": "iron",
+      "project": "iris%2Firon",
+      "apiBase": "https://gitlab.mpi-sws.org/api/v4",
+      "webBase": "https://gitlab.mpi-sws.org/iris/iron",
+      "revisionFile": "IRON_REVISION",
+      "localPath": "/home/srghma/projects/iron"
+    },
+    {
+      "id": "simuliris",
+      "project": "iris%2Fsimuliris",
+      "apiBase": "https://gitlab.mpi-sws.org/api/v4",
+      "webBase": "https://gitlab.mpi-sws.org/iris/simuliris",
+      "revisionFile": "SIMULIRIS_REVISION",
+      "localPath": "/home/srghma/projects/simuliris"
+    },
+    {
+      "id": "refinedc",
+      "project": "iris%2Frefinedc",
+      "apiBase": "https://gitlab.mpi-sws.org/api/v4",
+      "webBase": "https://gitlab.mpi-sws.org/iris/refinedc",
+      "revisionFile": "REFINEDC_REVISION",
+      "localPath": "/home/srghma/projects/refinedc"
+    }
+  ],
   "packages": [
     {
       "dir": "iris",
+      "repo": "iris",
       "prefix": "",
       "folders": [
         "algebra",
@@ -22,10 +68,53 @@
     },
     {
       "dir": "iris_heap_lang",
+      "repo": "iris",
       "prefix": "heap_lang.",
       "folders": [
         "lib"
       ],
+      "ignoredDirs": []
+    },
+    {
+      "dir": "lifetime",
+      "repo": "lambda-rust",
+      "prefix": "",
+      "folders": [],
+      "ignoredDirs": []
+    },
+    {
+      "dir": "lambda-rust",
+      "repo": "lambda-rust",
+      "prefix": "",
+      "folders": [],
+      "ignoredDirs": []
+    },
+    {
+      "dir": "actris",
+      "repo": "actris",
+      "prefix": "",
+      "folders": [],
+      "ignoredDirs": []
+    },
+    {
+      "dir": "theories",
+      "repo": "iron",
+      "prefix": "",
+      "folders": [],
+      "ignoredDirs": []
+    },
+    {
+      "dir": "theories",
+      "repo": "simuliris",
+      "prefix": "",
+      "folders": [],
+      "ignoredDirs": []
+    },
+    {
+      "dir": "theories",
+      "repo": "refinedc",
+      "prefix": "",
+      "folders": [],
       "ignoredDirs": []
     }
   ]

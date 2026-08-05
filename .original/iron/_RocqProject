@@ -1,0 +1,40 @@
+-Q theories iron
+
+# Flags
+-arg -w
+-arg -notation-overridden
+-arg -w
+-arg -redundant-canonical-projection
+-arg -w
+-arg -notation-for-abbreviation
+-arg -w
+-arg -missing-scheme
+-arg -w
+-arg -level-tolerance
+-arg -w
+-arg -postfix-notation-not-level-1
+
+theories/bi/fracpred.v
+theories/proofmode/fracpred.v
+theories/iron_logic/iron.v
+theories/iron_logic/fcinv.v
+theories/iron_logic/weakestpre.v
+theories/iron_logic/adequacy.v
+theories/iron_logic/lifting.v
+theories/heap_lang/heap.v
+theories/heap_lang/primitive_laws.v
+theories/heap_lang/adequacy.v
+theories/heap_lang/proofmode.v
+theories/heap_lang/lib/spawn.v
+theories/heap_lang/lib/par.v
+theories/heap_lang/lib/spin_lock.v
+theories/heap_lang/lib/spin_lock_track.v
+theories/heap_lang/lib/resource_transfer_par.v
+theories/heap_lang/lib/resource_transfer_fork.v
+theories/heap_lang/lib/resource_transfer_sts.v
+theories/heap_lang/lib/list.v
+theories/heap_lang/lib/bag.v
+theories/heap_lang/lib/queue.v
+theories/heap_lang/lib/message_passing.v
+theories/heap_lang/lib/message_passing_example.v
+theories/heap_lang/lib/dynamic_inv_dealloc.v

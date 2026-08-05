@@ -1,0 +1,26 @@
+Iron.Bi.FracPred -> iris.algebra.frac, iris.bi.bi, stdpp.coPset
+Iron.HeapLang.Adequacy -> Iron.HeapLang.Heap, Iron.IronLogic.Adequacy, Iron.IronLogic.WeakestPre, iris.algebra.big_op, iris.algebra.excl, iris.algebra.gmap, iris.algebra.ufrac, iris.algebra.ufrac_auth, iris.proofmode.proofmode
+Iron.HeapLang.Heap -> Iron.IronLogic.WeakestPre, Iron.ProofMode.FracPred, iris.algebra.excl, iris.algebra.lib, iris.base_logic.lib.own, iris.base_logic.lib.proph_map, iris.bi.lib.fractional, iris.heap_lang.lang, iris.proofmode.proofmode
+Iron.HeapLang.Lib.Assert -> Iron.HeapLang.ProofMode, iris.heap_lang.notation
+Iron.HeapLang.Lib.Bag -> Iron.HeapLang.Lib.List, Iron.HeapLang.Lib.SpinLock, Iron.HeapLang.ProofMode, iris.heap_lang.notation
+Iron.HeapLang.Lib.DynamicInvDealloc -> Iron.HeapLang.ProofMode, iris.heap_lang.notation
+Iron.HeapLang.Lib.List -> Iron.HeapLang.ProofMode, iris.heap_lang.notation
+Iron.HeapLang.Lib.MessagePassing -> Iron.HeapLang.ProofMode, Iron.IronLogic.FcInv, iris.algebra.agree, iris.algebra.csum, iris.algebra.excl, iris.algebra.frac, iris.heap_lang.notation, iron.heap_lang.lib
+Iron.HeapLang.Lib.MessagePassingExample -> Iron.HeapLang.ProofMode, iris.heap_lang.notation, iron.heap_lang.lib
+Iron.HeapLang.Lib.Par -> Iron.HeapLang.ProofMode, iris.heap_lang.notation, iron.heap_lang.lib
+Iron.HeapLang.Lib.Queue -> Iron.HeapLang.ProofMode, Iron.IronLogic.FcInv, iris.algebra.agree, iris.algebra.auth, iris.algebra.excl, iris.algebra.list, iris.heap_lang.notation
+Iron.HeapLang.Lib.ResourceTransferFork -> Iron.HeapLang.Lib.ResourceTransferSts, Iron.HeapLang.ProofMode, Iron.IronLogic.FcInv, iris.heap_lang.notation, iron.heap_lang.lib
+Iron.HeapLang.Lib.ResourceTransferPar -> Iron.HeapLang.Lib.ResourceTransferSts, Iron.HeapLang.ProofMode, Iron.IronLogic.FcInv, iris.heap_lang.notation, iron.heap_lang.lib
+Iron.HeapLang.Lib.ResourceTransferSts -> Iron.IronLogic.Iron, iris.algebra.excl, iris.proofmode.proofmode
+Iron.HeapLang.Lib.Reviewer88aExample -> (none)
+Iron.HeapLang.Lib.Spawn -> Iron.HeapLang.Lib.ResourceTransferSts, Iron.HeapLang.ProofMode, Iron.IronLogic.FcInv, iris.heap_lang.lang, iris.heap_lang.notation
+Iron.HeapLang.Lib.SpinLock -> Iron.HeapLang.ProofMode, Iron.IronLogic.FcInv, iris.algebra.excl, iris.heap_lang.notation
+Iron.HeapLang.Lib.SpinLockTrack -> Iron.HeapLang.Adequacy, Iron.HeapLang.ProofMode, Iron.IronLogic.FcInv, iris.algebra.auth, iris.algebra.excl, iris.heap_lang.lang, iris.heap_lang.notation
+Iron.HeapLang.PrimitiveLaws -> Iron.HeapLang.Heap, Iron.IronLogic.Lifting, Iron.IronLogic.WeakestPre, iris.heap_lang.class_instances, iris.heap_lang.notation, iris.heap_lang.tactics, iris.program_logic.ectx_lifting, iris.program_logic.total_ectx_lifting, iris.proofmode.proofmode
+Iron.HeapLang.ProofMode -> Iron.HeapLang.PrimitiveLaws, Iron.IronLogic.Lifting, Iron.IronLogic.WeakestPre, iris.heap_lang.class_instances, iris.heap_lang.notation, iris.heap_lang.tactics, iris.proofmode.proofmode, iris.proofmode.reduction, iris.proofmode.rocq_tactics
+Iron.IronLogic.Adequacy -> Iron.IronLogic.WeakestPre, iris.algebra.lib, iris.program_logic.adequacy, iris.proofmode.proofmode
+Iron.IronLogic.FcInv -> Iron.IronLogic.Iron, iris.algebra.lib, iris.proofmode.proofmode
+Iron.IronLogic.Iron -> Iron.Bi.FracPred, Iron.ProofMode.FracPred, iris.algebra.lib, iris.algebra.ufrac, iris.base_logic.lib.cancelable_invariants, iris.base_logic.lib.fancy_updates, iris.base_logic.lib.invariants, iris.bi.lib.fractional, iris.proofmode.proofmode
+Iron.IronLogic.Lifting -> Iron.IronLogic.WeakestPre, iris.program_logic.lifting, iris.proofmode.proofmode
+Iron.IronLogic.WeakestPre -> Iron.IronLogic.Iron, iris.program_logic.language, iris.program_logic.weakestpre, iris.proofmode.classes, iris.proofmode.proofmode
+Iron.ProofMode.FracPred -> Iron.Bi.FracPred, iris.bi.plainly, iris.proofmode.modality_instances, iris.proofmode.proofmode

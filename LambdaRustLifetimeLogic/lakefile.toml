@@ -1,0 +1,24 @@
+name = "lambda-rust-lifetime-logic"
+version = "0.1.0"
+keywords = ["lambda-rust-lifetime-logic"]
+defaultTargets = ["LambdaRustLifetimeLogic"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = true
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+weak.linter.style.header = false
+
+[[require]]
+name = "iris"
+path = "../Iris/"
+
+[[lean_lib]]
+name = "LambdaRustLifetimeLogic"
+
+[[lean_exe]]
+name = "dumpPortingData"
+srcDir = "LambdaRustLifetimeLogic/Std"
+root = "DumpPortingData"
+supportInterpreter = true

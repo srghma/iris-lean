@@ -1,0 +1,17 @@
+*.vo
+*.vio
+*.v.d
+*.vos
+*.vok
+.Makefile.rocq.d
+*.glob
+*.cache
+*.aux
+\#*\#
+.\#*
+*~
+*.bak
+builddep/
+Makefile.rocq
+Makefile.rocq.conf
+_opam

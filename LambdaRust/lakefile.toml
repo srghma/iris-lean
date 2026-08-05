@@ -1,0 +1,22 @@
+name = "lambda-rust"
+version = "0.1.0"
+keywords = ["lambda-rust"]
+defaultTargets = ["LambdaRust"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = true
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+linter.style.header = false
+
+[[require]]
+name = "iris"
+path = "../Iris/"
+
+[[require]]
+name = "lambda-rust-lifetime-logic"
+path = "../LambdaRustLifetimeLogic/"
+
+[[lean_lib]]
+name = "LambdaRust"

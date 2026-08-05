@@ -1,0 +1,75 @@
+RefinedC.Caesium.Base -> RefinedC.Caesium.Config.Config, RefinedC.Lithium.Base
+RefinedC.Caesium.Bitfield -> RefinedC.Caesium.Base, RefinedC.Caesium.BuiltinsSpecs, RefinedC.Caesium.IntType, RefinedC.Lithium.Definitions, RefinedC.Lithium.SimplClasses, stdpp.unstable.bitblast
+RefinedC.Caesium.BuiltinsSpecs -> RefinedC.Caesium.Base, RefinedC.Caesium.IntType, stdpp.unstable.bitblast
+RefinedC.Caesium.Byte -> RefinedC.Caesium.Base
+RefinedC.Caesium.Config.Config -> RefinedC.Caesium.Config.SelectedConfig
+RefinedC.Caesium.Config.DefaultConfig -> (none)
+RefinedC.Caesium.Config.NoAlignConfig -> (none)
+RefinedC.Caesium.Config.SelectedConfig -> (none)
+RefinedC.Caesium.GhostState -> RefinedC.Caesium.Lang, Stdlib.QArith, Stdlib.Qcanon, iris.algebra.agree, iris.algebra.auth, iris.algebra.big_op, iris.algebra.cmra_big_op, iris.algebra.csum, iris.algebra.excl, iris.algebra.frac, iris.algebra.gmap, iris.algebra.numbers, iris.base_logic.lib, iris.base_logic.lib.ghost_map, iris.bi.fractional, iris.proofmode.proofmode, stdpp.coPset
+RefinedC.Caesium.Heap -> RefinedC.Caesium.Base, RefinedC.Caesium.Byte, RefinedC.Caesium.IntType, RefinedC.Caesium.Layout, RefinedC.Caesium.Loc, RefinedC.Caesium.Struct, RefinedC.Caesium.Val, stdpp.gmap, stdpp.list
+RefinedC.Caesium.IntType -> RefinedC.Caesium.Base, RefinedC.Caesium.Byte, RefinedC.Caesium.Layout
+RefinedC.Caesium.Lang -> RefinedC.Caesium.Base, RefinedC.Caesium.Byte, RefinedC.Caesium.Heap, RefinedC.Caesium.IntType, RefinedC.Caesium.Layout, RefinedC.Caesium.Loc, RefinedC.Caesium.Struct, RefinedC.Caesium.Val, iris.program_logic.ectx_language, iris.program_logic.ectxi_language, iris.program_logic.language, stdpp.gmap, stdpp.list, stdpp.strings
+RefinedC.Caesium.Layout -> RefinedC.Caesium.Base
+RefinedC.Caesium.Lifting -> RefinedC.Caesium.GhostState, RefinedC.Caesium.Lang, RefinedC.Caesium.Notation, RefinedC.Caesium.Tactics, iris.program_logic.ectx_lifting, iris.program_logic.weakestpre, iris.proofmode.proofmode
+RefinedC.Caesium.Loc -> RefinedC.Caesium.Base, RefinedC.Caesium.Layout
+RefinedC.Caesium.Notation -> RefinedC.Caesium.Lang
+RefinedC.Caesium.ProofMode -> RefinedC.Caesium.Lifting, RefinedC.Caesium.Tactics, iris.program_logic.lifting, iris.program_logic.weakestpre, iris.proofmode.proofmode, iris.proofmode.reduction, iris.proofmode.rocq_tactics
+RefinedC.Caesium.Struct -> RefinedC.Caesium.Base, RefinedC.Caesium.IntType, RefinedC.Caesium.Layout, RefinedC.Caesium.Loc, stdpp.gmap, stdpp.list, stdpp.strings
+RefinedC.Caesium.Tactics -> RefinedC.Caesium.Notation, stdpp.fin_maps
+RefinedC.Caesium.Val -> RefinedC.Caesium.Base, RefinedC.Caesium.Byte, RefinedC.Caesium.IntType, RefinedC.Caesium.Layout, RefinedC.Caesium.Loc, RefinedC.Caesium.Struct
+RefinedC.Lithium.All -> RefinedC.Lithium.Definitions, RefinedC.Lithium.Instances, RefinedC.Lithium.Interpreter, RefinedC.Lithium.Lvar, RefinedC.Lithium.Normalize, RefinedC.Lithium.ProofState, RefinedC.Lithium.SimplClasses, RefinedC.Lithium.SimplInstances, RefinedC.Lithium.Solvers, RefinedC.Lithium.Syntax
+RefinedC.Lithium.Base -> RecordUpdate.RecordSet, Stdlib.ZArith.Znumtheory, iris.algebra.big_op, iris.bi.bi, iris.program_logic.weakestpre, iris.proofmode.proofmode, stdpp.gmap, stdpp.list, stdpp.natmap, stdpp.sorting, stdpp.ssreflect, stdpp.unstable.bitblast
+RefinedC.Lithium.Benchmarks.LiWand -> iris, lithium
+RefinedC.Lithium.Definitions -> RefinedC.Lithium.Base, RefinedC.Lithium.PureDefinitions, iris.base_logic.lib.iprop, iris.program_logic.language, iris.program_logic.weakestpre, iris.proofmode.proofmode
+RefinedC.Lithium.Hooks -> RefinedC.Lithium.Base
+RefinedC.Lithium.Instances -> RefinedC.Lithium.Base, RefinedC.Lithium.Definitions, RefinedC.Lithium.ProofState, RefinedC.Lithium.Syntax
+RefinedC.Lithium.Interpreter -> RefinedC.Lithium.Base, RefinedC.Lithium.Definitions, RefinedC.Lithium.Hooks, RefinedC.Lithium.Normalize, RefinedC.Lithium.ProofState, RefinedC.Lithium.SimplClasses, RefinedC.Lithium.SimplInstances, RefinedC.Lithium.Solvers, RefinedC.Lithium.Syntax, iris.proofmode.reduction, iris.proofmode.rocq_tactics
+RefinedC.Lithium.Lvar -> RefinedC.Lithium.Definitions, RefinedC.Lithium.ProofState, RefinedC.Lithium.SimplClasses
+RefinedC.Lithium.Normalize -> RefinedC.Lithium.Base, RefinedC.Lithium.Hooks, RefinedC.Lithium.PureDefinitions
+RefinedC.Lithium.ProofState -> RefinedC.Lithium.Base, RefinedC.Lithium.Definitions, RefinedC.Lithium.Hooks, RefinedC.Lithium.Syntax, iris.proofmode.reduction, iris.proofmode.rocq_tactics
+RefinedC.Lithium.PureDefinitions -> RefinedC.Lithium.Base, RefinedC.Lithium.Hooks, iris.bi.bi
+RefinedC.Lithium.SimplClasses -> RefinedC.Lithium.Base, iris.base_logic.lib.iprop
+RefinedC.Lithium.SimplInstances -> RefinedC.Lithium.Base, RefinedC.Lithium.PureDefinitions, RefinedC.Lithium.SimplClasses, iris.base_logic.lib.iprop, iris.proofmode.proofmode
+RefinedC.Lithium.Solvers -> RefinedC.Lithium.Base, RefinedC.Lithium.Hooks, RefinedC.Lithium.Normalize, RefinedC.Lithium.PureDefinitions, RefinedC.Lithium.SimplClasses
+RefinedC.Lithium.Syntax -> RefinedC.Lithium.Base, RefinedC.Lithium.Definitions, RefinedC.Lithium.Hooks
+RefinedC.Typing.Adequacy -> RefinedC.Caesium.GhostState, RefinedC.Typing.Bytes, RefinedC.Typing.Fixpoint, RefinedC.Typing.Function, RefinedC.Typing.Globals, RefinedC.Typing.Int, RefinedC.Typing.Programs, RefinedC.Typing.Type, iris.algebra.auth, iris.algebra.cmra_big_op, iris.algebra.csum, iris.algebra.excl, iris.algebra.gmap, iris.base_logic.lib.ghost_map, iris.program_logic.adequacy, iris.program_logic.language, iris.program_logic.weakestpre
+RefinedC.Typing.Annotations -> RefinedC.Typing.Base
+RefinedC.Typing.Array -> RefinedC.Typing.Bytes, RefinedC.Typing.Int, RefinedC.Typing.Own, RefinedC.Typing.Programs, RefinedC.Typing.Singleton, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions, iris.algebra.list
+RefinedC.Typing.AtomicBool -> RefinedC.Typing.Boolean, RefinedC.Typing.Int, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Automation -> RefinedC.Lithium.All, RefinedC.Lithium.Hooks, RefinedC.Typing.Automation.LocEq, RefinedC.Typing.Automation.Normalize, RefinedC.Typing.Automation.ProofState, RefinedC.Typing.Automation.Simplification, RefinedC.Typing.Automation.Solvers, RefinedC.Typing.Bytes, RefinedC.Typing.Function, RefinedC.Typing.Int, RefinedC.Typing.Own, RefinedC.Typing.Programs, RefinedC.Typing.Singleton, RefinedC.Typing.Struct, RefinedC.Typing.Type, iris.proofmode.reduction, iris.proofmode.rocq_tactics
+RefinedC.Typing.Automation.EnableDebug -> RefinedC.Lithium.Hooks, RefinedC.Typing.Typing
+RefinedC.Typing.Automation.LocEq -> RefinedC.Caesium.Base, RefinedC.Caesium.Lang, RefinedC.Lithium.Definitions, RefinedC.Typing.Programs
+RefinedC.Typing.Automation.Normalize -> RefinedC.Lithium.Normalize, RefinedC.Typing.Type
+RefinedC.Typing.Automation.ProofState -> RefinedC.Lithium.All, RefinedC.Lithium.Hooks, RefinedC.Typing.Automation.Solvers, RefinedC.Typing.Globals, RefinedC.Typing.Type
+RefinedC.Typing.Automation.Simplification -> RefinedC.Lithium.SimplClasses, RefinedC.Typing.Type
+RefinedC.Typing.Automation.Solvers -> RefinedC.Lithium.Hooks, RefinedC.Typing.Type
+RefinedC.Typing.Axioms -> Stdlib
+RefinedC.Typing.Base -> RefinedC.Caesium.ProofMode, RefinedC.Lithium.Definitions, RefinedC.Lithium.Syntax
+RefinedC.Typing.Bitfield -> RefinedC.Caesium.Bitfield, RefinedC.Lithium.SimplClasses, RefinedC.Typing.Boolean, RefinedC.Typing.Int, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Boolean -> RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Bytes -> RefinedC.Typing.Int, RefinedC.Typing.Own, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Constrained -> RefinedC.Typing.Optional, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Exist -> RefinedC.Typing.Optional, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Fixpoint -> RefinedC.Typing.Constrained, RefinedC.Typing.Exist, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Function -> RefinedC.Typing.Bytes, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Globals -> RefinedC.Typing.Axioms, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Immovable -> RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Int -> RefinedC.Typing.Boolean, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Intptr -> RefinedC.Typing.Int, RefinedC.Typing.Own, RefinedC.Typing.Programs, RefinedC.Typing.Singleton, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Locked -> RefinedC.Typing.Programs, RefinedC.Typing.TypeOptions, iris.algebra.agree, iris.algebra.auth, iris.algebra.big_op, iris.algebra.cmra_big_op, iris.algebra.csum, iris.algebra.excl, iris.algebra.frac, iris.algebra.gset
+RefinedC.Typing.Malloc -> RefinedC.Typing.Own, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.NaiveSimpl -> RefinedC.Lithium.Base, RefinedC.Lithium.Hooks, RefinedC.Lithium.Normalize, RefinedC.Lithium.ProofState, RefinedC.Lithium.PureDefinitions, RefinedC.Lithium.SimplClasses, RefinedC.Lithium.Solvers
+RefinedC.Typing.Optional -> RefinedC.Typing.Boolean, RefinedC.Typing.Int, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Own -> RefinedC.Typing.Boolean, RefinedC.Typing.Int, RefinedC.Typing.Optional, RefinedC.Typing.Programs, RefinedC.Typing.Singleton, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Padded -> RefinedC.Typing.Bytes, RefinedC.Typing.Int, RefinedC.Typing.Own, RefinedC.Typing.Programs, RefinedC.Typing.Struct, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Programs -> RefinedC.Caesium.ProofMode, RefinedC.Lithium.Hooks, RefinedC.Lithium.ProofState, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Singleton -> RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Struct -> RefinedC.Typing.Bytes, RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions, iris.algebra.list
+RefinedC.Typing.TaggedPtr -> RefinedC.Typing.Int, RefinedC.Typing.Intptr, RefinedC.Typing.Own, RefinedC.Typing.Programs, RefinedC.Typing.Singleton, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Tyfold -> RefinedC.Typing.Constrained, RefinedC.Typing.Exist, RefinedC.Typing.Optional, RefinedC.Typing.Programs, RefinedC.Typing.Singleton, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Type -> RefinedC.Caesium.Notation, RefinedC.Caesium.ProofMode, RefinedC.Lithium.SimplClasses, RefinedC.Typing.Annotations, RefinedC.Typing.Base, iris.base_logic.lib.invariants, iris.bi.fractional
+RefinedC.Typing.TypeOptions -> RefinedC.Typing.Type
+RefinedC.Typing.Typing -> RefinedC.Typing.Array, RefinedC.Typing.AtomicBool, RefinedC.Typing.Automation, RefinedC.Typing.Bitfield, RefinedC.Typing.Boolean, RefinedC.Typing.Bytes, RefinedC.Typing.Constrained, RefinedC.Typing.Exist, RefinedC.Typing.Fixpoint, RefinedC.Typing.Function, RefinedC.Typing.Globals, RefinedC.Typing.Immovable, RefinedC.Typing.Int, RefinedC.Typing.Intptr, RefinedC.Typing.Locked, RefinedC.Typing.Optional, RefinedC.Typing.Own, RefinedC.Typing.Padded, RefinedC.Typing.Programs, RefinedC.Typing.Singleton, RefinedC.Typing.Struct, RefinedC.Typing.TaggedPtr, RefinedC.Typing.Tyfold, RefinedC.Typing.Type, RefinedC.Typing.Union, RefinedC.Typing.Wand
+RefinedC.Typing.Union -> RefinedC.Typing.Bytes, RefinedC.Typing.Int, RefinedC.Typing.Padded, RefinedC.Typing.Programs, RefinedC.Typing.Struct, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions
+RefinedC.Typing.Wand -> RefinedC.Typing.Programs, RefinedC.Typing.Type, RefinedC.Typing.TypeOptions

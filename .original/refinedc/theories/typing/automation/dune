@@ -1,0 +1,6 @@
+(rocq.theory
+ (name refinedc.typing.automation)
+ (package refinedc)
+ (flags :standard -w -notation-incompatible-prefix -w -redundant-canonical-projection)
+ (synopsis "Lithium")
+ (theories Stdlib stdpp iris RecordUpdate Ltac2 caesium refinedc.typing lithium))

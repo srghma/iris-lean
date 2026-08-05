@@ -1,0 +1,6 @@
+(rocq.theory
+ (name lithium)
+ (package coq-lithium)
+ (flags :standard -w -notation-incompatible-prefix -w -redundant-canonical-projection)
+ (synopsis "Lithium")
+ (theories Stdlib stdpp iris RecordUpdate Ltac2))
